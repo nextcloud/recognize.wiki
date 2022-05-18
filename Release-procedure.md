@@ -3,7 +3,7 @@
     * package.json
     * info.xml
     * Makefile
-3. run `make all && make appstore`
+3. run `make all && make release`
 4. Commit and tag changes as `vx.x.x`
 5. `git push && git push --tags`
 6. Wait for CI to pass
