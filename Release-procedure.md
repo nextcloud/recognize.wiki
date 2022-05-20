@@ -3,6 +3,7 @@
     * package.json
     * info.xml
     * Makefile
+    * TagManager::RECOGNIZED_TAG
 3. run `make all && make release`
 4. Commit and tag changes as `vx.x.x`
 5. `git push && git push --tags`
