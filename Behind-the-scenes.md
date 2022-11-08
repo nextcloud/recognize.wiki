@@ -6,6 +6,8 @@ The `StorageCrawlJob` fetches 100 files with the necessary mime type from the st
 
 ## ClassifyXXXJob
 The Classifier Jobs fetch files from their respective queue and run a classifier model on the file contents by calling a Node.js process. For normal classifiers the returned tags will be set on the files that have been processed. In Case if the face classifier, the model returns face vectors along with some metadata for each face detected in a photo. Which are stored in a database table called `recognize_face_detections`.
+
+
 Note, that at a given time multiple classifier jobs may be running simultaneously, each adhering to the processor limits in isolation, so that in sum more CPUs and resources may be used than the number you set in the settings.
 
 ## ClusterFacesJob
