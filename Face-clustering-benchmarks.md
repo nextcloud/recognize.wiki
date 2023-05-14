@@ -1,12 +1,19 @@
 ## v4.0.1
 ```
+{ totalPhotos: 22775 }
 { detectedFaces: 14767 }
 { detectedFacesRate: 0.6483863885839737 }
-{ clusteredFaces: 2685 }
-{ clusteredFacesRate: 0.181824338 }
+{ detectedTargetFaces: 9115 }
+{ clusteredFaces: 2622 }
+{ clusteredFacesRate: 0.17755806866662152 }
+{ clusteredTargetFaces: 959 }
+{ clusteredTargetFacesRate: 0.1052111903455842 }
 { shitClusterRate: 0.10638297872340426 }
-{ averageClusterAccuracy: 0.8796363166345249 }
-{ weightedAccuracy: 0.159939291 }
+{ targettedShitClusterRate: 0.06593406593406594 }
+{ averageClusterAccuracy: 0.8848324957536976 }
+{ averageClusterTargetAccuracy: 0.9186972476685288 }
+{ weightedAccuracy: 0.15710914903949313 }
+{ weightedTargetAccuracy: 0.09665723099441789 }
 ```
 
 ## v4.0.1 with voting
