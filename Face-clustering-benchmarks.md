@@ -105,7 +105,7 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 ```
 </details>
 
-## v4.0.1 with voting , sampled rejections, original min sample size and alpha factor = 0.9
+## v4.0.1 with voting , sampled rejections, original min sample size and alpha factor = 0.6
 <details>
 <summary>Results</summary>
 ``
