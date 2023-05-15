@@ -138,7 +138,7 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 
 </details>
 
-## v4.0.1 with voting , sampled rejections, original min sample size and alpha factor = 0.8
+## v4.0.1 with voting , sampled rejections, proper sample size / cluster size ratio and alpha factor = 0.8
 <details>
 <summary>Results</summary>
 
@@ -157,6 +157,30 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { averageClusterTargetAccuracy: 0.8997387909814197 }
 { weightedAccuracy: 0.21909621595342754 }
 { weightedTargetAccuracy: 0.13177743126277514 }
+```
+
+</details>
+
+
+## v4.0.1 with voting , sampled rejections, increased min sample size and alpha factor = 0.8
+<details>
+<summary>Results</summary>
+
+```
+{ totalPhotos: 24225 }
+{ detectedFaces: 14767 }
+{ detectedFacesRate: 0.6095768833849329 }
+{ detectedTargetFaces: 9115 }
+{ clusteredFaces: 2492 }
+{ clusteredFacesRate: 0.16875465565111397 }
+{ clusteredTargetFaces: 866 }
+{ clusteredTargetFacesRate: 0.0950082281952825 }
+{ shitClusterRate: 0.09722222222222222 }
+{ targettedShitClusterRate: 0.08571428571428572 }
+{ averageClusterAccuracy: 0.8765403514566142 }
+{ averageClusterTargetAccuracy: 0.9022357439479288 }
+{ weightedAccuracy: 0.14792026517436735 }
+{ weightedTargetAccuracy: 0.08571981944694529 }
 ```
 
 </details>
