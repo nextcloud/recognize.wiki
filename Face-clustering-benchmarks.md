@@ -22,6 +22,8 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 </details>
 
 ## v4.0.1 with voting and smaller minSampleSize
+<details>
+<summary>Results</summary>
 ```
 { totalPhotos: 22775 }
 { detectedFaces: 14767 }
@@ -38,8 +40,11 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.1800202815119251 }
 { weightedTargetAccuracy: 0.11616844366368956 }
 ```
+</details>
 
 ## v4.0.1 with voting and sampled rejections
+<details>
+<summary>Results</summary>
 ```
 { totalPhotos: 22775 }
 { detectedFaces: 14767 }
@@ -56,8 +61,11 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.2005548008302911 }
 { weightedTargetAccuracy: 0.1273500817753703 }
 ```
+</details>
 
 ## v4.0.1 with voting, sampled rejections and original min sample size
+<details>
+<summary>Results</summary>
 ```
 { totalPhotos: 24225 }
 { detectedFaces: 14767 }
@@ -74,8 +82,11 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.1719120318717984 }
 { weightedTargetAccuracy: 0.10551521184407087 }
 ```
+</details>
 
 ## v4.0.1 with voting , sampled rejections, original min sample size and alpha factor = 0.9
+<details>
+<summary>Results</summary>
 ```
 { totalPhotos: 24225 }
 { detectedFaces: 14767 }
@@ -92,3 +103,4 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.17279877842533975 }
 { weightedTargetAccuracy: 0.10541918298604214 }
 ```
+</details>
