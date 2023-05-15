@@ -110,6 +110,7 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 ## v4.0.1 with voting , sampled rejections, original min sample size and alpha factor = 0.6
 <details>
 <summary>Results</summary>
+
 ```
 { totalPhotos: 24225 }
 { detectedFaces: 14767 }
@@ -126,4 +127,5 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.17162197503998797 }
 { weightedTargetAccuracy: 0.10584585003867308 }
 ```
+
 </details>
