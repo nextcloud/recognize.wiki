@@ -1,6 +1,8 @@
 Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 20-200 photos each.
 
 ## v4.0.1
+<details>
+<summary>Results</summary>
 ```
 { totalPhotos: 22775 }
 { detectedFaces: 14767 }
@@ -17,6 +19,7 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 { weightedAccuracy: 0.15710914903949313 }
 { weightedTargetAccuracy: 0.09665723099441789 }
 ```
+</details>
 
 ## v4.0.1 with voting and smaller minSampleSize
 ```
