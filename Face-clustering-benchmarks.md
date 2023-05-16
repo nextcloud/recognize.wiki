@@ -233,7 +233,7 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 </details>
 
 
-## v4.0.1 with voting , sampled rejections, reduced sample size / cluster size ratio and pruning fix
+## v4.0.1 with voting , sampled rejections, reduced sample size / cluster size ratio, pruning fix and too small identities removed from dataset
 <details>
 <summary>Results</summary>
 
