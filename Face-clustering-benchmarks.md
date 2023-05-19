@@ -263,14 +263,22 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 <summary>Results</summary>
 
 ```
-{ totalPhotos: 30751 }
+{ totalPhotos: 28751 }
 { detectedFaces: 26483 }
-{ detectedFacesRate: 0.8612077656011187 }
+{ detectedFacesRate: 0.9211157872769643 }
 { detectedTargetFaces: 7267 }
 { clusteredFaces: 7625 }
 { clusteredFacesRate: 0.28792055280746137 }
 { clusteredTargetFaces: 1772 }
 { clusteredTargetFacesRate: 0.2438420255951562 }
+{ averageTargetFacesPerIdentity: 5.196480938416422 }
+{ averageClusteredTargetFacesByIdentity: 4.422287390029325 }
+{ clusteredTargetFacesByIdentityRate: 0.6211279158486672 }
+{ identitiesWithPhotos: 710 }
+{ identitiesWithDetections: 341 }
+{ identitiesWithEnoughDetections: 245 }
+{ identitiesWithClusters: 227 }
+{ identitiesWithClustersRate: 0.926530612244898 }
 { shitClusterRate: 0.06178489702517163 }
 { targettedShitClusterRate: 0.012145748987854251 }
 { averageClusterAccuracy: 0.9100092673206291 }
