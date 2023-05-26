@@ -260,8 +260,6 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 
 ## v4.0.1 with voting , sampled rejections, reduced sample size / cluster size ratio, pruning fix, fixed dataset and unbatched clustering
 
-## v4.1.0
-
 <details>
 <summary>Results</summary>
 
@@ -291,6 +289,41 @@ Benchmark: ~22000 photos of the first ~2000 people from IMDb-Face dataset with 2
 ```
 
 </details>
+
+## v4.1.0
+
+<details>
+<summary>Results</summary>
+
+```
+{ totalPhotos: 30751 }
+{ detectedFaces: 26484 }
+{ detectedFacesRate: 0.8612402848687848 }
+{ detectedTargetFaces: 7267 }
+{ clusteredFaces: 8421 }
+{ clusteredFacesRate: 0.31796556411418214 }
+{ clusteredTargetFaces: 2059 }
+{ clusteredTargetFacesRate: 0.2833356268061098 }
+{ averageTargetFacesPerIdentity: 5.656593406593407 }
+{ averageClusteredTargetFacesByIdentity: 4.664835164835165 }
+{ clusteredTargetFacesByIdentityRate: 0.5979721111772682 }
+{ identitiesWithPhotos: 2001 }
+{ identitiesWithDetections: 364 }
+{ identitiesWithEnoughDetections: 272 }
+{ identitiesWithClusters: 238 }
+{ identitiesWithClustersRate: 0.875 }
+{ shitClusterRate: 0.0821917808219178 }
+{ targettedShitClusterRate: 0.02631578947368421 }
+{ averageClusterAccuracy: 0.881315888643071 }
+{ averageClusterTargetAccuracy: 0.9255094181587252 }
+{ weightedAccuracy: 0.2802281036951858 }
+{ weightedTargetAccuracy: 0.2622297911089604 }
+{ combinedScore: 0.6086151415765864, minCombinedScore: 0.6 }
+```
+
+</details>
+
+
 
 ## v4.1.0 + increase cluster separation to 0.35
 
