@@ -1,5 +1,5 @@
 ## SchedulerJob
-The first background job to be exectuted is the `SchedulerJob`. It enumerates all mounted storages and schedules a `StorageCrawlJob` for each of them.
+The first background job to be executed is the `SchedulerJob`. It enumerates all mounted storages and schedules a `StorageCrawlJob` for each of them.
 
 ## StorageCrawlJob
 The `StorageCrawlJob` fetches 100 files with the necessary mime type from the storage it was scheduled with and adds the files to the respective classifier queues.
